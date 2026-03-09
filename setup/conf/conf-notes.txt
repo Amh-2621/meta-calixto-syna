@@ -1,0 +1,18 @@
+### Shell environment set up for builds. ###
+
+You can now run 'bitbake <target>'
+
+Below listed are the machines and respective images that can be build for that profile
+
+  sl1680-optima-2gb       --------   astra-media, astra-media-oobe, astra-core
+  sl1680-optima-2gb-spi   --------   astra-tiny
+  sl1680-optima-2gb-usb   --------   astra-media
+    
+
+The image is generated in tmp/deploy/images/${MACHINE}/SYNAIMG and can be flashed to a
+development board with the U-boot dongle.
+
+Other commonly useful commands are:
+ - 'devtool' and 'recipetool' handle common recipe tasks
+ - 'bitbake-layers' handles common layer tasks
+ - 'oe-pkgdata-util' handles common target package tasks

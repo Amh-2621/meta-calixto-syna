@@ -1,0 +1,3 @@
+conf/machine/sl1680-optima-2gb.conf
+conf/machine/sl1680-optima-2gb-spi.conf
+conf/machine/sl1680-optima-2gb-usb.conf
